@@ -4,9 +4,10 @@ import logo_img from "../../assets/doctor.png";
 
 const Navbar = () => {
   return (
-    <section>
-      <nav className="bg-white shadow-md sticky top-0 z-50 px-10">
-        <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-5">
+    <header>
+      <nav className="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow-md z-50 px-10 transition-all duration-300">
+        <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+          {/* Logo Section */}
           <div className="flex items-center cursor-pointer">
             <span
               className="flex items-center gap-1 text-2xl font-bold text-blue-700 tracking-wide"
@@ -22,25 +23,25 @@ const Navbar = () => {
             </span>
           </div>
 
-         
+          {/* Menu Links */}
           <ul className="hidden md:flex space-x-8">
             {["Home", "Services", "About", "Contact"].map((item) => (
               <li key={item}>
                 <a
                   href={`#${item.toLowerCase()}`}
-                  className="relative font-medium text-gray-700 hover:text-blue-600 transition duration-300"
+                  className="relative font-medium text-gray-700 hover:text-blue-600 transition duration-300 group"
                   style={{ fontFamily: "'Poppins', sans-serif" }}
                 >
                   {item}
-                  <span className="absolute left-0 bottom-[-4px] w-0 h-[2px] bg-blue-600 transition-all duration-300 hover:w-full"></span>
+                  <span className="absolute left-0 bottom-[-4px] w-0 h-[2px] bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
                 </a>
               </li>
             ))}
           </ul>
 
-      
+          {/* Button */}
           <button
-            className="flex items-center gap-2 bg-blue-600 text-white px-5 py-3 cursor-pointer rounded-2xl hover:bg-blue-700 transition duration-300"
+            className="flex items-center gap-2 bg-blue-600 text-white px-5 py-3 rounded-lg cursor-pointer hover:bg-blue-700 transition duration-300 shadow-md hover:shadow-lg"
             style={{ fontFamily: "'Poppins', sans-serif", fontWeight: 500 }}
           >
             Book Appointment
@@ -48,7 +49,10 @@ const Navbar = () => {
           </button>
         </div>
       </nav>
-    </section>
+
+      {/* Spacer div so content is not hidden behind fixed navbar */}
+      <div className="h-[80px]" />
+    </header>
   );
 };
 

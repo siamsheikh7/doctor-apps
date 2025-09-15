@@ -45,7 +45,7 @@ const Hero = () => {
             Book trusted doctors and get professional treatment with modern facilities. Your health is our priority.
           </p>
 
-          {/* Stats */}
+          
           <div className="flex gap-6 flex-wrap">
             {[{ label: "Years Experience", value: experience },
               { label: "Qualified Doctors", value: doctors },
@@ -61,24 +61,24 @@ const Hero = () => {
             ))}
           </div>
 
-          <button className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl hover:bg-blue-700 transition duration-300">
+          <button className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-lg cursor-pointer hover:bg-blue-700 transition duration-300">
             Book Appointment
           </button>
         </motion.div>
 
-        {/* Right Side - Rotating Images */}
+        
         <motion.div
           initial={{ x: 60, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8 }}
           className="relative flex justify-center items-center gap-6"
         >
-          {/* Background Shapes behind doctors */}
+         
           <div className="absolute -top-16 -left-8 w-64 h-64 bg-gradient-to-tr from-purple-400 via-pink-300 to-yellow-300 rounded-[30%_70%_50%_50%] shadow-xl opacity-40 animate-pulse-slow -z-10"></div>
           <div className="absolute top-12 left-28 w-56 h-56 bg-gradient-to-br from-green-300 via-blue-300 to-teal-200 rounded-[50%_30%_60%_40%] shadow-lg opacity-35 animate-pulse-slow animation-delay-2000 -z-10"></div>
           <div className="absolute bottom-0 right-0 w-60 h-60 bg-gradient-to-l from-pink-200 via-red-300 to-purple-200 rounded-[60%_40%_40%_60%] shadow-xl opacity-30 animate-pulse-slow animation-delay-4000 -z-10"></div>
 
-          {/* Doctors Images with rotation */}
+          
           <div className="flex flex-col items-center gap-6 z-10">
             <motion.img
               src={doctor_img_1}
