@@ -32,8 +32,8 @@ const AboutHomePage = () => {
   ];
 
   return (
-    <section className="bg-gradient-to-b from-white to-blue-50 py-20 px-15">
-      <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <section className="bg-gradient-to-b from-white to-blue-50 py-20 px-6 md:px-12 lg:px-20">
+      <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
         {/* Left Side - Creative Image Grid */}
         <motion.div
           initial={{ opacity: 0, x: -80 }}
@@ -48,7 +48,7 @@ const AboutHomePage = () => {
             whileInView={{ scale: 1 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="absolute -top-10 -left-10 w-80 h-80 bg-blue-100 rounded-full blur-3xl opacity-30 -z-10"
+            className="absolute -top-10 -left-10 w-64 h-64 sm:w-72 sm:h-72 bg-blue-100 rounded-full blur-3xl opacity-30 -z-10"
           />
 
           {/* Image 1 */}
@@ -57,7 +57,7 @@ const AboutHomePage = () => {
             transition={{ type: "spring", stiffness: 200 }}
             src={about_img}
             alt="Team 1"
-            className="rounded-2xl shadow-lg w-full h-56 object-cover row-span-2"
+            className="rounded-2xl shadow-lg w-full h-44 sm:h-56 object-cover row-span-2"
           />
 
           {/* Image 2 */}
@@ -66,7 +66,7 @@ const AboutHomePage = () => {
             transition={{ type: "spring", stiffness: 200 }}
             src={about_img_1}
             alt="Team 2"
-            className="rounded-2xl shadow-lg w-full h-40 object-cover"
+            className="rounded-2xl shadow-lg w-full h-32 sm:h-40 object-cover"
           />
 
           {/* Image 3 */}
@@ -75,7 +75,7 @@ const AboutHomePage = () => {
             transition={{ type: "spring", stiffness: 200 }}
             src={about_img_2}
             alt="Team 3"
-            className="rounded-2xl shadow-lg w-full h-40 object-cover"
+            className="rounded-2xl shadow-lg w-full h-32 sm:h-40 object-cover"
           />
 
           {/* Image 4 - Positioned Overlapping */}
@@ -84,7 +84,7 @@ const AboutHomePage = () => {
             transition={{ type: "spring", stiffness: 200 }}
             src={about_img_3}
             alt="Team 4"
-            className="absolute bottom-[-20px] right-[-20px] w-32 h-32 rounded-2xl shadow-2xl border-4 border-white object-cover"
+            className="absolute bottom-[-15px] right-[-15px] w-24 h-24 sm:w-28 sm:h-28 rounded-2xl shadow-2xl border-4 border-white object-cover"
           />
         </motion.div>
 
@@ -101,22 +101,19 @@ const AboutHomePage = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight"
+            className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight"
           >
-            <div className="flex gap-5">
-            About <span
-                          className="flex items-center gap-1 text-5xl font-bold text-blue-700 tracking-wide"
-                          style={{ fontFamily: "'Playfair Display', serif" }}
-                        >
-                          D
-                          <img
-                            src={logo_img}
-                            alt="logo"
-                            className="h-5 w-5 object-contain"
-                          />
-                          ctorCare
-                        </span>
-                 </div>       
+            <div className="flex flex-wrap gap-2">
+              About{" "}
+              <span
+                className="flex items-center gap-1 text-blue-700 tracking-wide"
+                style={{ fontFamily: "'Playfair Display', serif" }}
+              >
+                D
+                <img src={logo_img} alt="logo" className="h-5 w-5 object-contain" />
+                ctorCare
+              </span>
+            </div>
           </motion.h2>
 
           <motion.p
@@ -124,7 +121,7 @@ const AboutHomePage = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
-            className="text-gray-600 text-lg leading-relaxed"
+            className="text-gray-600 text-base sm:text-lg leading-relaxed"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
             We are dedicated to transforming healthcare by connecting patients
@@ -134,7 +131,7 @@ const AboutHomePage = () => {
           </motion.p>
 
           {/* Key Points */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
             {keyPoints.map((point, index) => (
               <motion.div
                 key={index}
@@ -147,7 +144,7 @@ const AboutHomePage = () => {
               >
                 <div className="p-3 bg-blue-100 rounded-full">{point.icon}</div>
                 <div>
-                  <h4 className="text-lg font-semibold text-gray-900">
+                  <h4 className="text-base sm:text-lg font-semibold text-gray-900">
                     {point.title}
                   </h4>
                   <p className="text-gray-600 text-sm">{point.text}</p>
@@ -155,8 +152,6 @@ const AboutHomePage = () => {
               </motion.div>
             ))}
           </div>
-
-         
         </motion.div>
       </div>
     </section>

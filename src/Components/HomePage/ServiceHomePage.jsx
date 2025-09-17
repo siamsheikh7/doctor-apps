@@ -45,7 +45,7 @@ const ServiceHomePage = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-4xl md:text-5xl font-bold text-gray-900 mb-4"
+          className="text-3xl md:text-4xl font-bold text-gray-900 mb-4"
         >
           Our <span className="text-blue-600">Healthcare Services</span>
         </motion.h2>

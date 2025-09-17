@@ -20,8 +20,8 @@ const Hero = () => {
     };
 
     animateCount(setExperience, 7, 120);
-    animateCount(setDoctors, 23, 40);
-    animateCount(setPatients, 50, 30);
+    animateCount(setDoctors, 120, 40);
+    animateCount(setPatients, 350, 20);
   }, []);
 
   return (
@@ -37,7 +37,7 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
           className="space-y-6"
         >
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
+          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
             Quality Healthcare <br />
             <span className="text-blue-600">For Every Patient</span>
           </h1>
