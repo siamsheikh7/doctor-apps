@@ -10,7 +10,7 @@ const Doctors = () => {
   const displayedDoctors = doctorsData.slice(0, 8);
 
   return (
-    <section className="max-w-7xl mx-auto px-6 py-12">
+    <section className="max-w-7xl mx-auto px-6 py-25">
       {/* Section Title */}
       <div className="text-center mb-10">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
@@ -51,15 +51,7 @@ const Doctors = () => {
         ))}
       </div>
 
-      {/* See All Doctors Button */}
-      <div className="text-center mt-10">
-        <button
-          onClick={() => navigate("/services")} // or navigate("/doctors") if you have a doctors page
-          className="px-6 py-3 bg-gray-800 text-white rounded-xl shadow-md hover:bg-gray-900 transition text-lg font-medium"
-        >
-          See All Doctors
-        </button>
-      </div>
+      
     </section>
   );
 };
