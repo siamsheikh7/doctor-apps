@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import doctor_img_1 from "../../assets/doctor_img_1.png";
 import doctor_img_2 from "../../assets/doctor_img_2.png";
-import doctor_img_3 from "../../assets/doctor_img_3.png";
+import doctor_img_3 from "../../assets/doctor_img_3.PNG";
 
 const doctorsData = [
   { id: 1, name: "Dr. John Doe", category: "Cardiologist", img: doctor_img_1 },
