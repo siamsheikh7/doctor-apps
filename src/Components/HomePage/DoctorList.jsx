@@ -6,11 +6,10 @@ import { FaCalendarAlt } from "react-icons/fa";
 const Doctors = () => {
   const navigate = useNavigate();
 
-  // Show only first 8 doctors
   const displayedDoctors = doctorsData.slice(0, 8);
 
   return (
-    <section className="max-w-7xl mx-auto px-6 py-25">
+    <section className="max-w-7xl mx-auto px-6 py-16">
       {/* Section Title */}
       <div className="text-center mb-10">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
@@ -41,8 +40,8 @@ const Doctors = () => {
               <h3 className="text-lg font-semibold text-gray-800">{doctor.name}</h3>
               <p className="text-sm text-gray-500">{doctor.specialty}</p>
               <button
-                onClick={() => console.log(`Booking appointment with ${doctor.name}`)}
-                className="mt-4 w-full bg-blue-600 text-white rounded-xl py-2 flex items-center justify-center gap-2 hover:bg-blue-700 transition"
+                onClick={() => navigate(`/doctor-appointment/${doctor.id}`)}
+                className="mt-4 w-full cursor-pointer bg-blue-600 text-white rounded-xl py-2 flex items-center justify-center gap-2 hover:bg-blue-700 transition"
               >
                 <FaCalendarAlt className="text-sm" /> Book Appointment
               </button>
@@ -50,8 +49,11 @@ const Doctors = () => {
           </div>
         ))}
       </div>
-
-      
+      <div>
+        <div className="mt-10 text-center justify-center items-center ">
+          <button className="p-2 bg-blue-500 border-2xl text-white cursor-pointer">More Doctor's </button>
+        </div>
+      </div>
     </section>
   );
 };

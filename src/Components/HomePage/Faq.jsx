@@ -106,7 +106,7 @@ const FAQProfessional = () => {
         />
         <button
           type="submit"
-          className="px-6 py-4 rounded-2xl bg-blue-600 cursor-pointer text-white font-bold hover:bg-blue-700 transition-all"
+          className="px-6 py-4 rounded-2xl bg-gradient-to-r from-blue-900/80 to-indigo-900/70 cursor-pointer text-white font-bold hover:bg-blue-700 transition-all"
         >
           Search
         </button>

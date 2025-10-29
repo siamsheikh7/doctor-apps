@@ -37,7 +37,7 @@ const services = [
 
 const ServiceHomePage = () => {
   return (
-    <section className="bg-gradient-to-b from-blue-50 to-white py-20 px-10">
+    <section className="bg-gradient-to-b from-blue-50 to-white py-20 px-18">
       <div className="max-w-7xl mx-auto text-center">
         {/* Section Header */}
         <motion.h2

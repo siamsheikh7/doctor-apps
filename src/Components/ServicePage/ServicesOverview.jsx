@@ -13,7 +13,7 @@ const servicesData = [
 
 const ServicesOverview = () => {
   return (
-    <section className="py-20 bg-white" id="services">
+    <section className="py-20 px-10 bg-white" id="services">
       <div className="max-w-7xl mx-auto px-6 text-center">
         {/* Heading */}
         <motion.h2

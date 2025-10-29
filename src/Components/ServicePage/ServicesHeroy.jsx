@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <section className="relative bg-gradient-to-r from-blue-50 to-white overflow-hidden">
+    <section className="relative px-10 bg-gradient-to-r from-blue-50 to-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:flex lg:items-center lg:justify-between py-20">
         {/* Text Content */}
         <motion.div
@@ -29,7 +29,7 @@ const Hero = () => {
           >
             <a
               href="#booking"
-              className="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700 transition"
+              className="bg-gradient-to-r from-blue-900/80 to-indigo-900/70 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700 transition"
             >
               Book Appointment
             </a>

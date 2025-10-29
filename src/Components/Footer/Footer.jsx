@@ -15,7 +15,7 @@ const FooterProfessional = () => {
   };
 
   return (
-    <footer className="relative bg-gradient-to-r from-blue-900/80 via-indigo-800 to-indigo-900/70 text-white py-16 px-6 md:px-12 overflow-hidden">
+    <footer className="relative bg-gradient-to-r from-blue-900/80 via-indigo-800 to-indigo-900/70 text-white py-16 px-6 md:px-15 overflow-hidden">
       {/* Background shapes */}
       <div className="absolute -top-24 -left-20 w-80 h-80 bg-purple-700 rounded-full blur-3xl opacity-20 animate-pulse-slow -z-10"></div>
       <div className="absolute -bottom-24 -right-20 w-96 h-96 bg-blue-700 rounded-full blur-3xl opacity-20 animate-pulse-slow -z-10"></div>
@@ -41,7 +41,7 @@ const FooterProfessional = () => {
           <ul className="space-y-2">
             {["Home", "About", "Services", "Doctors", "Contact"].map((link, i) => (
               <li key={i}>
-                <a href={`/${link.toLowerCase()}`} className="hover:text-yellow-400 transition">
+                <a href={`/${link.toLowerCase()}`} className="text-zinc-300 hover:text-yellow-400 transition">
                   {link}
                 </a>
               </li>

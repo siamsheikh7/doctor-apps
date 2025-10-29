@@ -52,7 +52,7 @@ const testimonials = [
 
 const TestimonialsModern = () => {
   return (
-    <section className="relative py-32 px-6 md:px-12 bg-gradient-to-b from-indigo-50 via-blue-50 to-white overflow-hidden">
+    <section className="relative py-32 px-6 md:px-15 bg-gradient-to-b from-indigo-50 via-blue-50 to-white overflow-hidden">
       {/* Floating Background Shapes */}
       <div className="absolute -top-20 -left-20 w-96 h-96 bg-purple-200 rounded-full blur-3xl opacity-30 -z-10 animate-pulse-slow"></div>
       <div className="absolute -bottom-32 -right-24 w-80 h-80 bg-blue-200 rounded-full blur-3xl opacity-20 -z-10 animate-spin-slow"></div>
